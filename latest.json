@@ -9,13 +9,13 @@
     },
     "linux": {
       "file": "Ytility-2.0.0-linux-x86_64.tar.gz",
-      "sha256": "b4c7708fe28047b661e050e5698f54481754e6828783e549e4757b58696594b5",
-      "size": 23837275
+      "sha256": "b17e06bf2d68f3feacfcb88e7bff7fbc6ff7d012d4f1e5ad648a7f5e0dc73741",
+      "size": 23837120
     },
     "linux_deb": {
       "file": "ytility_2.0.0_amd64.deb",
-      "sha256": "b4a6129a6d841eb961642ff8c3b60e5df332172ff14e253e29569b25d197bf72",
-      "size": 19219328
+      "sha256": "4d26ab207a798a3d2ce9b371ba0fff62f3ad2c49dc9a7b500b6963d7d4a4326c",
+      "size": 19217384
     },
     "macos_arm64": {
       "file": "Ytility-2.0.0-macos-arm64.zip",
