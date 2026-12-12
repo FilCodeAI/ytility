@@ -1,15 +1,17 @@
-# Ytility 2.0.0
+# Ytility 2.1.0
 
 Генератор паролей и файловые утилиты для Windows, Linux и macOS.
-В репозитории только готовые сборки — исходного кода здесь нет.
+В версии 2.1.0 добавлены оформление Windows XP и новогодние
+элементы во всех оформлениях. В репозитории только готовые
+сборки — исходного кода здесь нет.
 
 ## Скачать
 
-- **Windows:** `Ytility-2.0.0-win64.exe` (или `Ytility-2.0.0-win64.zip` —
+- **Windows:** `Ytility-2.1.0-win64.exe` (или `Ytility-2.1.0-win64.zip` —
   там README, сертификат и установщик доверия).
-- **Linux:** `Ytility-2.0.0-linux-x86_64.tar.gz` (переносимый архив)
-  или `ytility_2.0.0_amd64.deb` (Debian/Ubuntu).
-- **macOS:** `Ytility-2.0.0-macos-arm64.zip` (Apple Silicon).
+- **Linux:** `Ytility-2.1.0-linux-x86_64.tar.gz` (переносимый архив)
+  или `ytility_2.1.0_amd64.deb` (Debian/Ubuntu).
+- **macOS:** `Ytility-2.1.0-macos-arm64.zip` (Apple Silicon).
 
 ## Автообновление
 
