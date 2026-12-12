@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "notes": "Ytility 2.0.0: общая версия для Windows, Linux и macOS (Apple Silicon); автообновление через GitHub; исправления устойчивости.",
+  "assets": {
+    "windows": {
+      "file": "Ytility-2.0.0-win64.exe",
+      "sha256": "0f033ee96edece8cb6722e3f72138a185dbf45421f52e6d7694a6145fc548c3e",
+      "size": 38652232
+    },
+    "linux": {
+      "file": "Ytility-2.0.0-linux-x86_64.tar.gz",
+      "sha256": "b4c7708fe28047b661e050e5698f54481754e6828783e549e4757b58696594b5",
+      "size": 23837275
+    },
+    "linux_deb": {
+      "file": "ytility_2.0.0_amd64.deb",
+      "sha256": "b4a6129a6d841eb961642ff8c3b60e5df332172ff14e253e29569b25d197bf72",
+      "size": 19219328
+    },
+    "macos_arm64": {
+      "file": "Ytility-2.0.0-macos-arm64.zip",
+      "sha256": "5b9035a25fff3f74143c6baa5d5971a740fd38f0b1d993c6e7b1072595392140",
+      "size": 19911104
+    }
+  }
+}
