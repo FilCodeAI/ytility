@@ -1,26 +1,26 @@
 {
-  "version": "2.3.0",
-  "notes": "Ytility 2.3.0: в «Длиннорезе» — поиск дубликатов по содержимому и похожих текстов, выбор корневых дисков, прогресс и удаление открытой папки в корзину.",
+  "version": "2.3.1",
+  "notes": "Ytility 2.3.1: обновление скачивается в фоне и показывает уведомление «Обновление готово!» без отдельного окна; установка — при закрытии приложения.",
   "assets": {
     "windows": {
-      "file": "Ytility-2.3.0-win64.exe",
-      "sha256": "edc757dce002fa9cbcda5d86e550debf04fcd71e94d5d04768b653849db3225c",
-      "size": 40238880
+      "file": "Ytility-2.3.1-win64.exe",
+      "sha256": "9c4672a8093a7cf690dba52231b9886462ca6752f997c78995313cfa9e7ddca3",
+      "size": 40189904
     },
     "linux": {
-      "file": "Ytility-2.3.0-linux-x86_64.tar.gz",
-      "sha256": "f4014ca819a23e364679058361bd5cafc0432c20b23e2050b81eb76a09a327db",
-      "size": 25716708
+      "file": "Ytility-2.3.1-linux-x86_64.tar.gz",
+      "sha256": "0247f04c5ec28927ab2cfc222c6a58bd345c927f6c9edee6e2e9f48769efc2b6",
+      "size": 25668143
     },
     "linux_deb": {
-      "file": "ytility_2.3.0_amd64.deb",
-      "sha256": "ce86f8a3e6fa9a8c2e77695aae61bcd445f9b743c1f77a08ae60e889de0f46d6",
-      "size": 20518916
+      "file": "ytility_2.3.1_amd64.deb",
+      "sha256": "0f0dfc29c23dc309410c80637e62f26174b82ebc1c8ea46f84b764a926abfc4f",
+      "size": 20462464
     },
     "macos_arm64": {
-      "file": "Ytility-2.3.0-macos-arm64.zip",
-      "sha256": "6d950c31186d9d1277ad3853be8654f485b51c2af670587d4fd55c3872446b5b",
-      "size": 21534413
+      "file": "Ytility-2.3.1-macos-arm64.zip",
+      "sha256": "75ea130b93e4769c0c79b462027b50da1552abfc9f800aeae70b28500b777004",
+      "size": 21486076
     }
   }
 }
