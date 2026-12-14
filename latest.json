@@ -1,26 +1,26 @@
 {
-  "version": "2.2.0",
-  "notes": "Ytility 2.2.0: единое оформление ttkbootstrap, переключатели «Логирование в файл» и «Новогоднее оформление», ML-оценка стойкости пароля к подбору.",
+  "version": "2.3.0",
+  "notes": "Ytility 2.3.0: в «Длиннорезе» — поиск дубликатов по содержимому и похожих текстов, выбор корневых дисков, прогресс и удаление открытой папки в корзину.",
   "assets": {
     "windows": {
-      "file": "Ytility-2.2.0-win64.exe",
-      "sha256": "61bd534604d6c40f8b6d69ece00577c665eac660ed669f04b0c303891124ec7b",
-      "size": 40209896
+      "file": "Ytility-2.3.0-win64.exe",
+      "sha256": "edc757dce002fa9cbcda5d86e550debf04fcd71e94d5d04768b653849db3225c",
+      "size": 40238880
     },
     "linux": {
-      "file": "Ytility-2.2.0-linux-x86_64.tar.gz",
-      "sha256": "418a234bab80a0343ae0dc947f10bcd4c50defab687134eb76fe0a54215a268a",
-      "size": 25440948
+      "file": "Ytility-2.3.0-linux-x86_64.tar.gz",
+      "sha256": "f4014ca819a23e364679058361bd5cafc0432c20b23e2050b81eb76a09a327db",
+      "size": 25716708
     },
     "linux_deb": {
-      "file": "ytility_2.2.0_amd64.deb",
-      "sha256": "fd8ec2cedb8aa2e9b45a8575973ddf1072757af2d78bd9c1ead66fa77d548c71",
-      "size": 20233992
+      "file": "ytility_2.3.0_amd64.deb",
+      "sha256": "ce86f8a3e6fa9a8c2e77695aae61bcd445f9b743c1f77a08ae60e889de0f46d6",
+      "size": 20518916
     },
     "macos_arm64": {
-      "file": "Ytility-2.2.0-macos-arm64.zip",
-      "sha256": "b6d48f2eae37aae08cfa055240fc4035bff5a8bb84485bde89cf602cb73b5a49",
-      "size": 21508624
+      "file": "Ytility-2.3.0-macos-arm64.zip",
+      "sha256": "6d950c31186d9d1277ad3853be8654f485b51c2af670587d4fd55c3872446b5b",
+      "size": 21534413
     }
   }
 }
