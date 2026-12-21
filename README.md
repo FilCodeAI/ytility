@@ -1,18 +1,33 @@
-# Ytility 2.3.1
+# Ytility 2.4.0
 
 Генератор паролей и файловые утилиты для Windows, Linux и macOS.
-В версии 2.3.1 обновление скачивается в фоне: когда файл готов и проверен,
-появляется уведомление «Обновление готово!», а установка выполняется при
-закрытии приложения. В «Длиннорезе» есть поиск дубликатов по содержимому
-и похожих текстов. В репозитории только готовые сборки — исходного кода
-здесь нет.
+В версии 2.4.0 для Windows добавлен раздел «Мотопатч»: он снимает проверку
+пароля кодплуга в установленном Motorola CPS, делает резервную копию
+каталога CPS и кодплугов, сохраняет `.bak` рядом с DLL и умеет
+откатывать изменения. В репозитории только готовые сборки — исходного
+кода здесь нет.
 
 ## Скачать
 
-- **Windows:** `Ytility-2.3.1-win64.exe`.
+- **Windows:** `Ytility-2.4.0-win64.exe`.
 - **Linux:** `Ytility-2.3.1-linux-x86_64.tar.gz` (переносимый архив)
-  или `ytility_2.3.1_amd64.deb` (Debian/Ubuntu).
-- **macOS:** `Ytility-2.3.1-macos-arm64.zip` (Apple Silicon).
+  или `ytility_2.3.1_amd64.deb` (Debian/Ubuntu) — последняя сборка для Linux.
+- **macOS:** `Ytility-2.3.1-macos-arm64.zip` (Apple Silicon) — последняя
+  сборка для macOS.
+
+## «Мотопатч» (Windows)
+
+Откройте «Мотопатч» в главном меню. Утилита находит Motorola CPS,
+проверяет, что он закрыт, и по кнопке «Пропатчить DLL» (после
+подтверждения и обязательного бэкапа в `C:\Backup\MotorolaCPS`)
+правит тела методов:
+
+- `CommonLib.dll` → `Motorola.Common.Communication.CommonUtil.IsPasswordValidationSuccess` → `return true;`
+- `Common.Communication.IshHandler.dll` → `Motorola.Common.Communication.IshHandler.PasswordStatusResponse.VerifyPasswordStatus` → `this.f = true;`
+
+Оригиналы сохраняются как `*.dll.bak`, откат — кнопкой «Откатить .bak».
+Для записи DLL нужны права администратора. Патч не поможет при Enhanced
+Codeplug Password Protection, а также на APX и TETRA CPS Plus.
 
 ## Автообновление
 
@@ -46,7 +61,7 @@ SmartScreen у самоподписанного сертификата може�
 ## Данные
 
 - Windows: рядом с exe — `random_parol_v9.log`, `parols_v9.txt`,
-  `settings_v9.json`.
+  `settings_v9.json`, `motopatch.log`.
 - Linux: `~/.local/share/ytility/` и `~/.config/ytility/`.
 
 ## «Дискогас»

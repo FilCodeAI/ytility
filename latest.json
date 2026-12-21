@@ -1,26 +1,11 @@
 {
-  "version": "2.3.1",
-  "notes": "Ytility 2.3.1: обновление скачивается в фоне и показывает уведомление «Обновление готово!» без отдельного окна; установка — при закрытии приложения.",
-  "assets": {
-    "windows": {
-      "file": "Ytility-2.3.1-win64.exe",
-      "sha256": "9c4672a8093a7cf690dba52231b9886462ca6752f997c78995313cfa9e7ddca3",
-      "size": 40189904
-    },
-    "linux": {
-      "file": "Ytility-2.3.1-linux-x86_64.tar.gz",
-      "sha256": "0247f04c5ec28927ab2cfc222c6a58bd345c927f6c9edee6e2e9f48769efc2b6",
-      "size": 25668143
-    },
-    "linux_deb": {
-      "file": "ytility_2.3.1_amd64.deb",
-      "sha256": "0f0dfc29c23dc309410c80637e62f26174b82ebc1c8ea46f84b764a926abfc4f",
-      "size": 20462464
-    },
-    "macos_arm64": {
-      "file": "Ytility-2.3.1-macos-arm64.zip",
-      "sha256": "75ea130b93e4769c0c79b462027b50da1552abfc9f800aeae70b28500b777004",
-      "size": 21486076
-    }
-  }
+    "version":  "2.4.0",
+    "notes":  "Ytility 2.4.0: раздел «Мотопатч» для Windows — снятие проверки пароля кодплуга в Motorola CPS, бэкап в C:\\Backup\\MotorolaCPS, .bak и откат.",
+    "assets":  {
+                   "windows":  {
+                                   "file":  "Ytility-2.4.0-win64.exe",
+                                   "sha256":  "e466131622b2713e575c0f9c14df707dee7b083c0caf330aa7dc60c7a1561b92",
+                                   "size":  40315136
+                               }
+               }
 }
