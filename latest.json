@@ -1,11 +1,11 @@
 {
-    "version":  "2.4.0",
-    "notes":  "Ytility 2.4.0: раздел «Мотопатч» для Windows — снятие проверки пароля кодплуга в Motorola CPS, бэкап в C:\\Backup\\MotorolaCPS, .bak и откат.",
+    "version":  "2.4.1",
+    "notes":  "Ytility 2.4.1: раздел «Паролом» для Windows — снятие проверки пароля кодплуга в Motorola CPS, бэкап в C:\\Backup\\MotorolaCPS, .bak и откат.",
     "assets":  {
                    "windows":  {
-                                   "file":  "Ytility-2.4.0-win64.exe",
-                                   "sha256":  "e466131622b2713e575c0f9c14df707dee7b083c0caf330aa7dc60c7a1561b92",
-                                   "size":  40315136
+                                   "file":  "Ytility-2.4.1-win64.exe",
+                                   "sha256":  "4dac01d3efe62ddc9c27f15af79b484b4ab3a23e20788a727d064c96a8f346c8",
+                                   "size":  40314328
                                }
                }
 }
