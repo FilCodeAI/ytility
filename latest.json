@@ -1,11 +1,11 @@
 {
-    "version":  "2.4.1",
-    "notes":  "Ytility 2.4.1: раздел «Паролом» для Windows — снятие проверки пароля кодплуга в Motorola CPS, бэкап в C:\\Backup\\MotorolaCPS, .bak и откат.",
+    "version":  "2.4.2",
+    "notes":  "Ytility 2.4.2: исправлено обновление — новый exe запускается как самостоятельный процесс и не блокирует удаление временной папки _MEI; обновление сообщает об ошибке, если exe занят другим окном. Раздел «Паролом» для Windows без изменений.",
     "assets":  {
                    "windows":  {
-                                   "file":  "Ytility-2.4.1-win64.exe",
-                                   "sha256":  "4dac01d3efe62ddc9c27f15af79b484b4ab3a23e20788a727d064c96a8f346c8",
-                                   "size":  40314328
+                                   "file":  "Ytility-2.4.2-win64.exe",
+                                   "sha256":  "0bd6c17b6b05621d73bcc3a3bb9fb162f2c3a8929a78955b4a2ccd85af7d7b5f",
+                                   "size":  40318576
                                }
                }
 }
